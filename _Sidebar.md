@@ -7,6 +7,7 @@
   - **[Administration](Administration)**
   - **[Tracking](Tracking)**
   - **[Web interface](Web-interface)**
+  - **[Orchestrator](EMBArk-orchestrator)**
 - **[Installation](Installation)**
   - **[Prerequisites](Installation#prerequisites)**
   - **[Automated installation](Installation#classic-installation)**
