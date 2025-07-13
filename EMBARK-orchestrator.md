@@ -7,6 +7,7 @@ In this section we will explain the orchestrator and the corresponding features.
 3. You can now add a configuration, this config servers for an ip range meaning a range of workers
 4. Add a config via the corresponding button, you can see the fields in the picture
 5. Given a specific ip range and the needed ssh credentials workers will be scanned and listed
+
 ![Configuration](static/images/Config.png)
 
 ### Basics
@@ -17,6 +18,7 @@ These are the basic steps of creating a config, after this you have several fiel
 3. Install: Will install the corresponding configuration onto the worker
 
 If the process was successful and a worker was found it should look similiar to this figure
+
 ![Worker and Config example](static/images/Worker.png)
 
 ### Subfunctions
@@ -28,5 +30,4 @@ There are also subfunctions for either the config or a single worker. If a entir
 4. Hard Reset: Cleanup of the worker (deletes all, including dependencies)
 5. Soft Reset: Only stops docker of emba and removes Images and Logs
 
-Also shown in this figure
 ![Config Options](static/images/Config_Options.png)
